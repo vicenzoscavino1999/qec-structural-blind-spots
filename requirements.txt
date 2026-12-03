@@ -1,0 +1,12 @@
+# Reference environment, Python 3.12. Native finite-model checks also use a C++20 compiler.
+numpy==2.5.5
+scipy==1.18.1
+stim==1.16.0
+ldpc==2.4.1
+pymatching==2.4.0
+relay-bp==0.3.0
+networkx==3.7
+matplotlib==3.11.2
+pillow==13.0.0
+psutil==7.2.2
+threadpoolctl==3.8.0
